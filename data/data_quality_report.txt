@@ -1,0 +1,12 @@
+MarketScope BI — Data Quality Report
+====================================
+Rows in source: 2240
+Rows after duplicate removal: 2240
+Duplicate rows removed: 0
+Missing income values before treatment: 24
+Implausible income values (>200,000) set missing: 1
+Income treatment: median by Education, then overall median fallback.
+Invalid age values excluded from Age analytics: 3
+Age reference year: 2014 (aligned to the supplied dataset period).
+Rows in clean output: 2240
+Columns in clean output: 35
