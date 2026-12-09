@@ -97,7 +97,7 @@ streamlit run app.py
 4. Deploy and test the generated public URL.
 5. Add the final live URL and screenshots to this README after deployment.
 
-**Live dashboard:** _Add the deployed URL here after publishing._
+**Live dashboard:** https://marketscope-bi-rbqb5gve3tvvfrsh3nsq8v.streamlit.app/._
 
 ## Three actionable business recommendations
 These are decision frameworks to validate against the dashboard's actual filtered results; they are not pre-claimed findings.
